@@ -9,7 +9,6 @@
 ![Go](https://img.shields.io/badge/Go-1.25-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Languages](https://img.shields.io/badge/Languages-VI_%7C_EN-6366f1?style=for-the-badge)
 
-**[🚀 Open website](https://3d-geographic-information-system.vercel.app)**
 &nbsp; · &nbsp;
 **[🗺️ Explore 3D](https://3d-geographic-information-system.vercel.app/index.html)**
 
@@ -22,19 +21,6 @@
 ## ✨ About the project
 
 An academic **3D Geographic Information Systems** project combining an interactive model of **Vinhomes West Point, Hanoi** with a property management portal. The scene represents towers **W1, W2, W3**, the podium, roads, landscaping and rooftop amenities.
-
-
-## 🔑 Try the resident portal
-
-Explore the [live website](https://3d-geographic-information-system.vercel.app/pages/login.html) with the shared demo account:
-
-| Email | Password |
-|---|---|
-| `resident@vinhomes.com` | `resident123` |
-
-This account is for exploring the demo. Please avoid entering personal or confidential information in the shared account.
-
-Use **Chat with admin** in the resident portal to ask questions or share feedback. Administrators have a dedicated inbox with user search, unread counts, conversation history and open/resolved filters. Messages are saved and delivered through an authenticated WebSocket connection, with automatic reconnection and polling fallback. Both interfaces support English and Vietnamese.
 
 ## 🧭 Features
 
@@ -120,9 +106,6 @@ The integration script starts and removes an isolated PostgreSQL test container.
 
 VNPay is currently configured for **sandbox testing**. Terminal approval and IPN registration are managed by VNPay. See [VNPay deployment notes](backend/VNPAY_DEPLOYMENT.md) for configuration and callback behavior. Keep credentials in environment variables.
 
-## 🔎 Google Search Console
-
-The public 3D model is listed in [sitemap.xml](https://3d-geographic-information-system.vercel.app/sitemap.xml), advertised by [robots.txt](https://3d-geographic-information-system.vercel.app/robots.txt). Login and portal pages send `X-Robots-Tag: noindex, follow`; authentication remains responsible for protecting private data.
 
 The URL-prefix property is `https://3d-geographic-information-system.vercel.app/`. Keep the Google verification tags in both `index.html` and `pages/login.html`: the site root redirects to the login page, which Google checks during verification. Search Console verification and sitemap submission do not guarantee indexing or rankings.
 
@@ -132,12 +115,6 @@ Built for learning 3D GIS visualization and property management workflows. The m
 
 
 ---
-
-<div align="center">
-
-**[🏙️ Visit Vinhomes West Point 3D GIS](https://3d-geographic-information-system.vercel.app)**
-
-</div>
 
 ### Chat delivery
 
